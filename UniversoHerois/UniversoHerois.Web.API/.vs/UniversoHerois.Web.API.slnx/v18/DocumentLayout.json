@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\repository\\equiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:repository\\equiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\controllers\\equipecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:controllers\\equipecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\controllers\\heroicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:controllers\\heroicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\dto\\equipedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:dto\\equipedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\controllers\\missaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:controllers\\missaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\dto\\missaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:dto\\missaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\interfaces\\imissaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:interfaces\\imissaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\interfaces\\iheroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:interfaces\\iheroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\interfaces\\iequiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:interfaces\\iequiperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\repository\\heroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:repository\\heroirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\repository\\missaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:repository\\missaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\dto\\heroidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:dto\\heroidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|c:\\users\\54590704811\\desktop\\universoherois\\universoherois.web.api\\bdcontextuniverso\\universocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2CA5A5-03B3-172B-8408-3F41CE02925F}|UniversoHerois.Web.API.csproj|solutionrelative:bdcontextuniverso\\universocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:29:57.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HeroiController.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Controllers\\HeroiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HeroiController.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Controllers\\HeroiController.cs",
+              "RelativeToolTip": "Controllers\\HeroiController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAkwFMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:15:36.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MissaoController.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Controllers\\MissaoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MissaoController.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Controllers\\MissaoController.cs",
+              "RelativeToolTip": "Controllers\\MissaoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:15:48.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EquipeController.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Controllers\\EquipeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EquipeController.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Controllers\\EquipeController.cs",
+              "RelativeToolTip": "Controllers\\EquipeController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwE0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:15:25.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MissaoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\DTO\\MissaoDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\MissaoDTO.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\DTO\\MissaoDTO.cs",
+              "RelativeToolTip": "DTO\\MissaoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:13:31.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EquipeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\DTO\\EquipeDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\EquipeDTO.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\DTO\\EquipeDTO.cs",
+              "RelativeToolTip": "DTO\\EquipeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:10:47.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EquipeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Repository\\EquipeRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\EquipeRepository.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Repository\\EquipeRepository.cs",
+              "RelativeToolTip": "Repository\\EquipeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:48:55.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IMissaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Interfaces\\IMissaoRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMissaoRepository.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Interfaces\\IMissaoRepository.cs",
+              "RelativeToolTip": "Interfaces\\IMissaoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:45:00.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IHeroiRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Interfaces\\IHeroiRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IHeroiRepository.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Interfaces\\IHeroiRepository.cs",
+              "RelativeToolTip": "Interfaces\\IHeroiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:44:45.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEquipeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Interfaces\\IEquipeRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IEquipeRepository.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Interfaces\\IEquipeRepository.cs",
+              "RelativeToolTip": "Interfaces\\IEquipeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:44:31.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MissaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Repository\\MissaoRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\MissaoRepository.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Repository\\MissaoRepository.cs",
+              "RelativeToolTip": "Repository\\MissaoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:48:45.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HeroiRepository.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Repository\\HeroiRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\HeroiRepository.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\Repository\\HeroiRepository.cs",
+              "RelativeToolTip": "Repository\\HeroiRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:48:37.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HeroiDTO.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\DTO\\HeroiDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\HeroiDTO.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\DTO\\HeroiDTO.cs",
+              "RelativeToolTip": "DTO\\HeroiDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:12:53.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T11:43:34.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UniversoContext.cs",
+              "DocumentMoniker": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\BdContextUniverso\\UniversoContext.cs",
+              "RelativeDocumentMoniker": "BdContextUniverso\\UniversoContext.cs",
+              "ToolTip": "C:\\Users\\54590704811\\Desktop\\UniversoHerois\\UniversoHerois.Web.API\\BdContextUniverso\\UniversoContext.cs",
+              "RelativeToolTip": "BdContextUniverso\\UniversoContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T11:43:12.058Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
